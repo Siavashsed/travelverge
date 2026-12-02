@@ -432,5 +432,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Tropical Travel Guides Are Written for the Wrong Month",
+    "slug": "tropical-travel-guides-wrong-month",
+    "meta_description": "A resort reviewer explains what tropical travel guides get wrong about weather, reefs, spas and health, and how to plan around it.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/9149403/pexels-photo-9149403.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "untourism.int",
+      "who.int",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Venice's 5 Euro Entry Fee Barely Thinned the Crowds. It Still Mattered.",
+    "slug": "venice-entry-fee-2024-retrospective",
+    "meta_description": "Venice's 2024 day-tripper fee did not empty the lagoon, but it changed how cities talk about overtourism. A first-hand look at what it did and didn't do.",
+    "date": "September 30, 2024",
+    "date_iso": "2024-09-30",
+    "author": "Sasha Volkov",
+    "image": "https://images.pexels.com/photos/30990672/pexels-photo-30990672.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "comune.venezia.it",
+      "whc.unesco.org",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
