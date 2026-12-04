@@ -486,5 +486,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Night at a High-End Ryokan Is Ninety Percent Choreography",
+    "slug": "japan-ryokan-night-onsen-inn-feels-like",
+    "meta_description": "What a night at a high-end Japanese ryokan really feels like: arrival tea, the onsen rules, kaiseki dinner, futon, and what it costs.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Sasha Volkov",
+    "image": "https://images.pexels.com/photos/8952726/pexels-photo-8952726.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jnto.go.jp",
+      "env.go.jp"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
