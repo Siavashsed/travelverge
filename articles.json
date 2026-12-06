@@ -520,5 +520,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Japan's Best Ryokans Sell Silence, and a Private Onsen Is Worth Paying For",
+    "slug": "japan-luxury-ryokan-private-onsen-guide",
+    "meta_description": "A firsthand guide to Japan's luxury ryokans and private onsen: what the price really buys, what to book, and the mistakes I made so you don't.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/7300476/pexels-photo-7300476.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jnto.go.jp",
+      "env.go.jp"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
