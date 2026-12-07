@@ -537,5 +537,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Private Island Resort Is Worth It, But Only for One Reason",
+    "slug": "private-island-resort-worth-the-price",
+    "meta_description": "Is a private island resort worth the price? After three stays, here's what the nightly rate really buys, what it hides, and who should book.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/9215859/pexels-photo-9215859.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tourism.gov.mv",
+      "cia.gov"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
