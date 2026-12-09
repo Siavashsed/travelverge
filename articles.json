@@ -554,5 +554,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kyoto's Best Ryokan Stays Reward the Guest Who Stops Planning",
+    "slug": "kyoto-ryokan-experience-finest-inns",
+    "meta_description": "A first-hand guide to the Japan ryokan experience in Kyoto: what the finest traditional inns cost, how to choose one, and the mistakes to avoid.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Global Traveler Marco",
+    "image": "https://images.pexels.com/photos/5473221/pexels-photo-5473221.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jnto.go.jp",
+      "mhlw.go.jp"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
