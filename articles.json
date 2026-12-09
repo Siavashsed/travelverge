@@ -571,5 +571,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Dubai's Priciest Hotels Sell Gold Leaf. The Real Luxury Is Elsewhere",
+    "slug": "dubai-ultra-luxury-hotels-reviewed",
+    "meta_description": "I reviewed Dubai's ultra-luxury hotels firsthand. Here's where the opulence earns its price, and where authentic experience beats the gold leaf.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/7199831/pexels-photo-7199831.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "dubaitourism.gov.ae",
+      "jumeirah.com",
+      "guide.michelin.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "America Reopened Its Borders on November 8 and Hotels Exhaled",
+    "slug": "us-border-reopening-november-2021",
+    "meta_description": "On November 8, 2021, the US let vaccinated visitors back in after nearly 20 months. Here's what the reopening meant for hotels, spas and travelers.",
+    "date": "July 21, 2021",
+    "date_iso": "2021-07-21",
+    "author": "Ahmed Hassan",
+    "image": "https://images.pexels.com/photos/33389722/pexels-photo-33389722.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "unwto.org",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
