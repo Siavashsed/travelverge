@@ -625,5 +625,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ask a Concierge for Something Ordinary and Watch Their Face",
+    "slug": "how-to-judge-a-hotel-concierge",
+    "meta_description": "The fastest way to judge a hotel concierge is a small, dull request, not a dream reservation. Here's what I check, and what the crossed keys really mean.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/9565864/pexels-photo-9565864.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "lesclefsdor.org",
+      "forbestravelguide.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
