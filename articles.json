@@ -660,5 +660,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Glass Igloo Probably Won't Show You the Northern Lights",
+    "slug": "nordic-winter-retreats-glass-igloos",
+    "meta_description": "Nordic winter retreats sell glass igloos, but the aurora and the sauna do the real work. Here's what I'd book, when, and what to skip.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Sasha Volkov",
+    "image": "https://images.pexels.com/photos/28344022/pexels-photo-28344022.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "swpc.noaa.gov",
+      "jamanetwork.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
