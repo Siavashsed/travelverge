@@ -677,5 +677,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Mexico's Best Resorts Aren't Where the Tourists Go",
+    "slug": "best-mexico-resorts-small-and-quiet",
+    "meta_description": "The best Mexico resorts are small, quiet and far from the big hotel strips. Here's how to pick one, what to avoid, and when to go.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/5079145/pexels-photo-5079145.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "datatur.sectur.gob.mx",
+      "optics.marine.usf.edu",
+      "travel.state.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
