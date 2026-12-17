@@ -696,5 +696,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Havana's Best Hotel Rooms Cost More Than They Should",
+    "slug": "havana-best-hotels-overpriced",
+    "meta_description": "Cuba hotels in 2026: which Havana rooms earn their price, what the five-star label really means, and the three questions to ask before you book.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Ahmed Hassan",
+    "image": "https://images.pexels.com/photos/34803483/pexels-photo-34803483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "onei.gob.cu",
+      "state.gov",
+      "travel.state.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Day America Dropped Its Pre-Flight Test and Luxury Travel Exhaled",
+    "slug": "us-drops-covid-test-requirement-2022",
+    "meta_description": "On June 12, 2022 the US ended its pre-departure COVID test for arriving flyers. A resort reviewer on what it changed for guests and hotels.",
+    "date": "August 13, 2022",
+    "date_iso": "2022-08-13",
+    "author": "Global Traveler Marco",
+    "image": "https://images.pexels.com/photos/11888487/pexels-photo-11888487.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cdc.gov",
+      "unwto.org",
+      "ustravel.org"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
