@@ -733,5 +733,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Book the Beach, Not the Suite, on Your Next Splurge",
+    "slug": "luxury-beach-resorts-book-the-beach",
+    "meta_description": "Luxury beach resorts sell you the room. Judge the sand, swim and shade first. Here's how I check a beach before paying.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Ahmed Hassan",
+    "image": "https://images.pexels.com/photos/9119679/pexels-photo-9119679.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "usla.org",
+      "unwto.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
