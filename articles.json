@@ -751,5 +751,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Spa Retreat Glow Fades Fast. Book It Differently.",
+    "slug": "spa-retreat-glow-fades-fast",
+    "meta_description": "A good spa retreat buys you rest, not a reset. How to pick one, how many treatments to book, and how to make the calm last past Monday.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/18696926/pexels-photo-18696926.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "globalwellnessinstitute.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Washington Just Sued Marriott Over the $95 Nightly Surprise",
+    "slug": "marriott-resort-fee-lawsuit-2019",
+    "meta_description": "D.C.'s 2019 resort fee lawsuit against Marriott targets hidden nightly charges. Here's why I think it's overdue and what to check before booking.",
+    "date": "March 20, 2019",
+    "date_iso": "2019-03-20",
+    "author": "Sasha Volkov",
+    "image": "https://images.pexels.com/photos/7821344/pexels-photo-7821344.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "oag.dc.gov",
+      "ftc.gov",
+      "sps.nyu.edu"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
