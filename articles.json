@@ -787,5 +787,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Tropical Resort Is Fine. Your Month Is the Problem.",
+    "slug": "tropical-travel-guides-month-before-resort",
+    "meta_description": "The tropical travel guides worth trusting start with month and coast, then the resort. Here's how to check both before you pay a deposit.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Ahmed Hassan",
+    "image": "https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nhc.noaa.gov",
+      "who.int",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
