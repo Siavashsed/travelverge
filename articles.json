@@ -805,5 +805,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Never Trust a Spa Review Written After One Night",
+    "slug": "spa-reviews-after-one-night",
+    "meta_description": "Resort and spa reviews based on one night miss what matters. Here's how I test a property, and how you can read reviews better.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Sasha Volkov",
+    "image": "https://images.pexels.com/photos/7365407/pexels-photo-7365407.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "tripadvisor.com",
+      "globalwellnessinstitute.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
