@@ -842,5 +842,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Japan's Best Onsen Ryokans Deserve Two Nights, Not One",
+    "slug": "japan-best-onsen-ryokans-first-timers",
+    "meta_description": "Japan's best onsen ryokans for first-timers: where to go, what you'll pay, bathing etiquette and why two nights beats one.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/36053232/pexels-photo-36053232.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "env.go.jp",
+      "visitkinosaki.com",
+      "statistics.jnto.go.jp",
+      "caa.go.jp",
+      "heart.bmj.com"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
