@@ -881,5 +881,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pick Your Amalfi Town First. The Hotel Comes Second.",
+    "slug": "amalfi-coast-cliffside-hotels-which-town",
+    "meta_description": "Amalfi Coast cliffside hotels differ wildly by town. Here's how to choose between Positano, Praiano, Amalfi and Ravello before you book.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Nina Bergstrom",
+    "image": "https://images.pexels.com/photos/35493332/pexels-photo-35493332.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whc.unesco.org",
+      "stradeanas.it",
+      "travelmar.it",
+      "en.wikipedia.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Thomas Cook Is Gone, and Your Holiday Was Never Guaranteed",
+    "slug": "thomas-cook-collapse-2019-lesson",
+    "meta_description": "The 2019 Thomas Cook collapse stranded 150,000 travellers. Here's what ATOL covered, what it didn't, and how to book your next holiday.",
+    "date": "June 09, 2019",
+    "date_iso": "2019-06-09",
+    "author": "Ahmed Hassan",
+    "image": "https://images.pexels.com/photos/5957553/pexels-photo-5957553.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "en.wikipedia.org",
+      "caa.co.uk",
+      "legislation.gov.uk",
+      "ons.gov.uk"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
