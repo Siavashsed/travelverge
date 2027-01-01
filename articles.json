@@ -920,5 +920,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Baden-Baden, Karlovy Vary or Vichy? Only One Got Me Naked",
+    "slug": "baden-baden-karlovy-vary-vichy-spas",
+    "meta_description": "Baden-Baden, Karlovy Vary and Vichy compared: which historic European spa town to book first, what each ritual feels like, and who should skip it.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Sasha Volkov",
+    "image": "https://images.pexels.com/photos/27873590/pexels-photo-27873590.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whc.unesco.org",
+      "carasana.de",
+      "karlovyvary.cz",
+      "ard.bmj.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
